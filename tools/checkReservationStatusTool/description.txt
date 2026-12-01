@@ -1,0 +1,6 @@
+Check a guest's upcoming reservation and optionally past stays.
+Call this only after identity verification succeeds.
+Use it to answer questions about room, dates, status, payment, and balance.
+Required: guestName.
+Optional: includePastStays (true only if the guest asks about previous stays).
+If guestName is missing, ask for it instead of calling this tool.

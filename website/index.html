@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reservation assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Sora:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/app.css" />
+</head>
+<body>
+  <div class="atmosphere" aria-hidden="true"></div>
+
+  <main class="shell">
+    <section class="stage">
+      <div class="transcript" id="transcript" aria-live="polite"></div>
+
+      <div class="composer" id="nameComposer" hidden>
+        <div class="composer-row">
+          <input id="nameInput" type="text" autocomplete="name" placeholder="First and last name" />
+          <button id="nameSend" type="button">Send</button>
+        </div>
+      </div>
+
+      <div class="talk-hint" id="talkHint" hidden>
+        <span class="talk-waves" aria-hidden="true">
+          <i></i><i></i><i></i><i></i><i></i>
+        </span>
+        <span class="talk-hint-text">Your turn — speak now</span>
+      </div>
+
+      <div class="controls">
+        <button id="startBtn" class="primary" type="button">Start conversation</button>
+        <button id="stopBtn" class="ghost" type="button" disabled>End</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
+

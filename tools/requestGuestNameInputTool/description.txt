@@ -1,0 +1,5 @@
+Show a text input box in the UI so the guest can TYPE their full name.
+Call this right after one short spoken instruction to use the on-screen box.
+CRITICAL: After this tool returns, remain SILENT. Do not speak, do not repeat the request,
+do not say you are waiting. Simply wait for the guest's typed name as the next user message.
+Do not call checkGuestProfileTool until you also have their date of birth.

@@ -1,0 +1,8 @@
+Look up and securely verify a hotel guest profile.
+Required: guestName AND dob.
+Call this ONLY after both values are collected:
+- guestName from requestGuestNameInputTool (typed by the guest)
+- dob spoken (or clearly stated) by the guest, converted by you to exact YYYY-MM-DD
+dob MUST be ISO format only, e.g. 1991-06-05 (never "June 5 1991").
+The server compares dob to the database. If verification fails, no profile details are returned.
+Do NOT call this tool with only a name.

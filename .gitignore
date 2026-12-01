@@ -1,0 +1,11 @@
+# Environnements virtuels et variables locales
+.env
+.env.*
+*.env
+!.env.example
+
+# Dossiers et fichiers Python
+__pycache__/
+*.py[cod]
+.venv
+venv/

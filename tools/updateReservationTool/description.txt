@@ -1,0 +1,6 @@
+Update an existing reservation: change room type and/or append a special request.
+Only use after the guest clearly confirms what they want changed.
+Required: reservationId.
+Provide at least one of newRoomType or newSpecialRequest.
+If reservationId is unknown, first call checkReservationStatusTool, confirm with the guest, then call this tool.
+If required details are missing, ask the guest instead of calling this tool.
